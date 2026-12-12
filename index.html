@@ -3,91 +3,275 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TomorrowSight | 公司官网筹备中</title>
+    <title>TomorrowSight — Leather · Fur · Outerwear | 翌豐（香港）國際</title>
     <meta
       name="description"
-      content="TomorrowSight 公司官网正在筹备中。网站将用于展示公司介绍、核心业务、产品服务、新闻动态与联系方式。"
+      content="TomorrowSight (HK) International — A Hong Kong trading house specialising in premium leather, fur and outerwear. 翌豐（香港）國際有限公司，立足香港，连接中国制造与全球市场。"
+    />
+    <meta name="keywords" content="TomorrowSight, 翌豐, Leather, Fur, Outerwear, Hong Kong Fashion Trading, 皮衣, 皮草, 跨境电商, Shopify, Amazon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="TomorrowSight 首页">TomorrowSight</a>
-      <nav aria-label="主导航">
-        <a href="#about">公司介绍</a>
-        <a href="#business">核心业务</a>
-        <a href="#services">产品服务</a>
-        <a href="#contact">联系我们</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="TomorrowSight">
+        <span class="brand-en">TomorrowSight</span>
+        <span class="brand-cn">翌豐・香港</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#manifesto">Manifesto</a>
+        <a href="#editorial">Editorial</a>
+        <a href="#categories">Collections</a>
+        <a href="#house">The House</a>
+        <a href="#business">Trade</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="lang"><span>EN</span><span class="divider">·</span><span class="active">中文</span></div>
     </header>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Official Website</p>
-          <h1>TomorrowSight 公司官网正在筹备中</h1>
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <figure class="hero-image slot" data-fallback="01">
+        <img src="images/01-hero.jpg" alt="TomorrowSight campaign" onerror="this.style.display='none'" />
+      </figure>
+      <div class="hero-overlay"></div>
+      <div class="hero-copy">
+        <p class="eyebrow light">Autumn / Winter · Hong Kong</p>
+        <h1 class="display">
+          <span class="line">The Craft of</span>
+          <span class="line italic">Leather &amp; Fur</span>
+          <span class="line small">— from China, for the world —</span>
+        </h1>
+        <p class="lede light">
+          翌豐（香港）國際有限公司。立足香港，整合十余年中国服装供应链，
+          以皮革、毛皮与外套品类，服务全球买家与品牌。
+        </p>
+        <a class="link-underline light" href="#editorial">Discover the Collection</a>
+      </div>
+      <div class="hero-scroll"><span>SCROLL</span></div>
+    </section>
+
+    <!-- ========== MANIFESTO ========== -->
+    <section class="section manifesto" id="manifesto">
+      <p class="eyebrow">Maison Statement</p>
+      <h2 class="display center">
+        <em>A House of</em><br />
+        Chinese Craftsmanship,<br />
+        Hong Kong Vision.
+      </h2>
+      <div class="manifesto-body">
+        <p>
+          我们相信，中国的服装产业已经具备世界级的工艺与柔性生产能力——
+          从一张皮革的鞣制，到一件大衣的针脚，从毛皮的拼接，到羽绒的填充。
+        </p>
+        <p>
+          <strong>TomorrowSight</strong> 以香港为国际化窗口，
+          把这份来自中国工厂的匠心，用奢侈品行业熟悉的语言，
+          重新交付给欧美、中东与新兴市场的买家与品牌。
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== EDITORIAL GRID ========== -->
+    <section class="editorial" id="editorial">
+      <div class="editorial-head">
+        <p class="eyebrow">Editorial · AW Collection</p>
+        <h2 class="display">Campaign.</h2>
+      </div>
+      <div class="editorial-grid">
+        <figure class="ed-item tall slot" data-fallback="02">
+          <img src="images/02-leather.jpg" alt="Leather editorial" onerror="this.style.display='none'" />
+          <figcaption>
+            <span class="num">01</span>
+            <span class="cat">Leather</span>
+            <span class="cn">皮衣</span>
+          </figcaption>
+        </figure>
+        <figure class="ed-item slot" data-fallback="03">
+          <img src="images/03-fur.jpg" alt="Fur editorial" onerror="this.style.display='none'" />
+          <figcaption>
+            <span class="num">02</span>
+            <span class="cat">Fur</span>
+            <span class="cn">皮草</span>
+          </figcaption>
+        </figure>
+        <figure class="ed-item slot" data-fallback="04">
+          <img src="images/04-outerwear.jpg" alt="Outerwear editorial" onerror="this.style.display='none'" />
+          <figcaption>
+            <span class="num">03</span>
+            <span class="cat">Outerwear</span>
+            <span class="cn">外套</span>
+          </figcaption>
+        </figure>
+        <figure class="ed-item wide slot" data-fallback="05">
+          <img src="images/05-atelier.jpg" alt="Atelier" onerror="this.style.display='none'" />
+          <figcaption>
+            <span class="num">04</span>
+            <span class="cat">The Atelier</span>
+            <span class="cn">工坊</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== CATEGORIES ========== -->
+    <section class="section categories dark" id="categories">
+      <p class="eyebrow light">Collections</p>
+      <h2 class="display light">Four Pillars.</h2>
+      <div class="pillars">
+        <article>
+          <span class="pillar-num">I</span>
+          <h3>Leather Jackets<em>皮衣</em></h3>
+          <p>机车、复古、商务三条线。小牛皮、羊皮、植鞣皮多种工艺，男女款。</p>
+        </article>
+        <article>
+          <span class="pillar-num">II</span>
+          <h3>Fur Coats<em>皮草</em></h3>
+          <p>狐狸毛、貂绒、羊羔毛大衣与拼接款。工厂级针工与配色体系。</p>
+        </article>
+        <article>
+          <span class="pillar-num">III</span>
+          <h3>Down &amp; Overcoats<em>羽绒・大衣</em></h3>
+          <p>户外羽绒、长款大衣、风衣与季节性外套，覆盖轻奢至中高端价位带。</p>
+        </article>
+        <article>
+          <span class="pillar-num">IV</span>
+          <h3>Ready-to-wear<em>男女装</em></h3>
+          <p>针织、西装、牛仔、T 恤等日常时装线，为品牌客户提供完整开发支持。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== THE HOUSE ========== -->
+    <section class="section house" id="house">
+      <div class="house-grid">
+        <figure class="house-image slot" data-fallback="06">
+          <img src="images/06-house.jpg" alt="The House" onerror="this.style.display='none'" />
+        </figure>
+        <div class="house-text">
+          <p class="eyebrow">The House · 公司介绍</p>
+          <h2 class="display">A Hong Kong<br /><em>Trading House.</em></h2>
           <p>
-            这里将作为 TomorrowSight 的官方网站入口。我们正在整理公司介绍、
-            核心业务、产品服务、新闻动态与联系方式，完整内容将陆续更新。
+            TomorrowSight (HK) International Limited，
+            中文名<strong>翌豐（香港）國際有限公司</strong>，
+            2025 年于香港注册成立。
           </p>
-          <a class="primary-link" href="#contact">保持联系</a>
+          <p>
+            核心团队深耕中国男女装行业十余年，
+            在皮革、毛皮、羽绒与外套品类拥有完整的工厂资源、
+            品控体系与款式开发能力。
+            公司以香港为国际化窗口，整合内地成熟供应链，
+            面向跨境电商平台与海外买家、品牌与经销商提供一站式服务。
+          </p>
+          <ul class="house-stats">
+            <li><strong>10<span>+</span></strong><em>Years of expertise<br />行业经验</em></li>
+            <li><strong>400<span>+</span></strong><em>Partner factories<br />合作工厂</em></li>
+            <li><strong>2025</strong><em>Founded in Hong Kong<br />香港成立</em></li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="section" id="about">
-        <p class="eyebrow">About</p>
-        <h2>公司介绍</h2>
-        <p>
-          TomorrowSight 的品牌与业务信息正在准备中。后续这里将展示公司的定位、
-          发展方向、团队背景、愿景使命与核心价值。
-        </p>
-      </section>
+    <!-- ========== BUSINESS ========== -->
+    <section class="section business dark" id="business">
+      <p class="eyebrow light">Trade · 核心业务</p>
+      <h2 class="display light">Three Lines of Trade.</h2>
+      <div class="trade-cards">
+        <article>
+          <span class="roman">I</span>
+          <h3>Cross-border Retail<em>跨境电商零售</em></h3>
+          <p>运营 Shopify 独立站与 Amazon 店铺，面向欧美市场销售中高端皮衣与外套。</p>
+        </article>
+        <article>
+          <span class="roman">II</span>
+          <h3>B2B Export<em>出口贸易</em></h3>
+          <p>为海外品牌与买手提供 OEM / ODM 代工、大货批发与小单快反服务。</p>
+        </article>
+        <article>
+          <span class="roman">III</span>
+          <h3>Supply-chain Services<em>供应链整合</em></h3>
+          <p>依托 400+ 工厂网络，提供找厂、验厂、开发打样、品控与物流报关的一站式方案。</p>
+        </article>
+      </div>
+    </section>
 
-      <section class="section alt" id="business">
-        <p class="eyebrow">Business</p>
-        <h2>核心业务</h2>
-        <div class="cards">
-          <article>
-            <span>01</span>
-            <h3>业务方向</h3>
-            <p>用于展示公司主要业务板块、服务对象与能力范围。</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>解决方案</h3>
-            <p>用于展示公司面向客户或合作伙伴提供的解决方案。</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>合作机会</h3>
-            <p>用于展示商务合作、渠道合作、项目合作等信息。</p>
-          </article>
+    <!-- ========== JOURNAL / TIMELINE ========== -->
+    <section class="section journal" id="journal">
+      <p class="eyebrow">Journal · The Chapters</p>
+      <h2 class="display">A House in Motion.</h2>
+      <ol class="chapters">
+        <li>
+          <span class="chapter-year">MMXXV<em>2025</em></span>
+          <h3>The House is Founded</h3>
+          <p>翌豐（香港）國際有限公司于香港注册成立，整合十余年中国服装供应链资源，确立皮革、毛皮、羽绒与外套四大品类主线。</p>
+        </li>
+        <li>
+          <span class="chapter-year">MMXXVI<em>2026</em></span>
+          <h3>Global Trade Network, Activated</h3>
+          <p>与多家内地出口贸易商及服装工厂达成战略合作，跨境贸易通路搭建完成；Shopify、Amazon 与 B2B 三条出海通路同步启用，首批样品进入全球市场。</p>
+        </li>
+        <li>
+          <span class="chapter-year">MMXXVII<em>2027 →</em></span>
+          <h3>Scale, Elevation, Beyond</h3>
+          <p>全球店铺规模化运营，B2B 大货订单常态化交付；同步推进自有品牌线与中东、东南亚、拉美新兴市场渠道布局。</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact · 合作洽谈</p>
+      <h2 class="display center">
+        <em>Enquiries</em><br />are welcomed.
+      </h2>
+      <p class="contact-lede center">
+        无论你是寻求稳定中国供应链的海外买手，<br />
+        还是希望共同开拓海外渠道的品牌与合作方，<br />
+        欢迎通过以下方式与我们取得联系。
+      </p>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <span>Company</span>
+          <strong>TOMORROW SIGHT (HONGKONG)<br />INTERNATIONAL LIMITED</strong>
+          <em>翌豐（香港）國際有限公司</em>
         </div>
-      </section>
-
-      <section class="section" id="services">
-        <p class="eyebrow">Services</p>
-        <h2>产品服务</h2>
-        <p>
-          产品与服务内容将在确认后更新。当前页面先作为正式官网上线前的占位入口，
-          确保域名可以访问，并为后续内容发布预留结构。
-        </p>
-      </section>
-
-      <section class="section contact" id="contact">
-        <p class="eyebrow">Contact</p>
-        <h2>联系我们</h2>
-        <p>官网内容正在完善中。如需更新公司介绍、联系方式或产品资料，可随时替换本页面内容。</p>
+        <div class="contact-box">
+          <span>Headquarters</span>
+          <strong>Hong Kong SAR</strong>
+          <em>Incorporated 2025</em>
+        </div>
         <div class="contact-box">
           <span>Domain</span>
           <strong>tomorrowsight.cn</strong>
+          <em>Official website</em>
         </div>
-      </section>
-    </main>
+        <div class="contact-box">
+          <span>Business</span>
+          <strong>Enquiries welcomed</strong>
+          <em>商务邮箱即将开通</em>
+        </div>
+      </div>
+    </section>
 
     <footer class="site-footer">
-      <span>© 2026 TomorrowSight. All rights reserved.</span>
-      <span>Website in preparation.</span>
+      <div class="footer-top">
+        <span class="footer-mark">TomorrowSight</span>
+      </div>
+      <div class="footer-inner">
+        <div>
+          <strong>TomorrowSight (HK) International Limited</strong>
+          <span>翌豐（香港）國際有限公司 · Incorporated in Hong Kong SAR</span>
+        </div>
+        <div class="footer-meta">
+          <span>Leather · Fur · Outerwear</span>
+          <span>© 2025–2026 TomorrowSight. All rights reserved.</span>
+        </div>
+      </div>
     </footer>
   </body>
 </html>

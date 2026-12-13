@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TomorrowSight — Leather · Fur · Outerwear | 翌豐（香港）國際</title>
+    <title>TomorrowSight — Hong Kong International Trading &amp; AI Commerce | 翌豐（香港）國際有限公司</title>
     <meta
       name="description"
-      content="TomorrowSight (HK) International — A Hong Kong trading house specialising in premium leather, fur and outerwear. 翌豐（香港）國際有限公司，立足香港，连接中国制造与全球市场。"
+      content="TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED — Hong Kong trading house integrating 10+ years of China apparel supply-chain expertise with cross-border retail, B2B sourcing advisory, cross-category trade and AI-powered commerce."
     />
-    <meta name="keywords" content="TomorrowSight, 翌豐, Leather, Fur, Outerwear, Hong Kong Fashion Trading, 皮衣, 皮草, 跨境电商, Shopify, Amazon" />
+    <meta
+      name="keywords"
+      content="TomorrowSight, 翌豐（香港）國際有限公司, Hong Kong Trading House, Leather, Fur, Outerwear, Cross-border Retail, Shopify, Amazon, B2B Sourcing Advisory, AI Commerce"
+    />
     <link rel="stylesheet" href="fonts/fonts.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -16,17 +19,22 @@
     <header class="site-header" id="top">
       <a class="brand" href="#top" aria-label="TomorrowSight">
         <span class="brand-en">TomorrowSight</span>
-        <span class="brand-cn">翌豐・香港</span>
+        <span class="brand-cn" data-zh="翌豐・香港" data-en="Hong Kong">翌豐・香港</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#manifesto">Manifesto</a>
-        <a href="#editorial">Editorial</a>
-        <a href="#categories">Collections</a>
-        <a href="#house">The House</a>
-        <a href="#business">Trade</a>
-        <a href="#contact">Contact</a>
+        <a href="#manifesto" data-zh="理念" data-en="Manifesto">理念</a>
+        <a href="#categories" data-zh="品類" data-en="Collections">品類</a>
+        <a href="#house" data-zh="關於翌豐" data-en="The House">關於翌豐</a>
+        <a href="#business" data-zh="核心業務" data-en="Services">核心業務</a>
+        <a href="#ai-studio" data-zh="AI 賦能" data-en="AI Studio">AI 賦能</a>
+        <a href="#journal" data-zh="發展路徑" data-en="Roadmap">發展路徑</a>
+        <a href="#contact" data-zh="聯繫" data-en="Contact">聯繫</a>
       </nav>
-      <div class="lang"><span>EN</span><span class="divider">·</span><span class="active">中文</span></div>
+      <div class="lang" role="group" aria-label="Language switcher">
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <span class="divider">·</span>
+        <button type="button" data-set-lang="zh" class="active" aria-pressed="true">繁體中文</button>
+      </div>
     </header>
 
     <!-- ========== HERO ========== -->
@@ -36,38 +44,51 @@
       </figure>
       <div class="hero-overlay"></div>
       <div class="hero-copy">
-        <p class="eyebrow light">Autumn / Winter · Hong Kong</p>
+        <p class="eyebrow light" data-zh="Hong Kong · Supply Chain · AI Commerce" data-en="Hong Kong · Supply Chain · AI Commerce">
+          Hong Kong · Supply Chain · AI Commerce
+        </p>
         <h1 class="display">
           <span class="line">The Craft of</span>
-          <span class="line italic">Leather &amp; Fur</span>
-          <span class="line small">— from China, for the world —</span>
+          <span class="line italic">Leather &amp; Trade</span>
+          <span class="line small" data-zh="— 立足香港 · 供應鏈與 AI 跨境商貿 —" data-en="— Hong Kong Hub · Supply Chain &amp; AI Trade —">
+            — 立足香港 · 供應鏈與 AI 跨境商貿 —
+          </span>
         </h1>
-        <p class="lede light">
-          翌豐（香港）國際有限公司。立足香港，整合十余年中国服装供应链，
-          以皮革、毛皮与外套品类，服务全球买家与品牌。
+        <p
+          class="lede light"
+          data-zh="翌豐（香港）國際有限公司。立足香港，以逾十年服裝供應鏈經驗為根基，結合私有化 AI 數碼營運能力，提供跨境零售、B2B 採購諮詢及跨品類進出口貿易服務。"
+          data-en="TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED. Based in Hong Kong, combining over a decade of China apparel supply-chain expertise with in-house AI commerce operations across cross-border retail, B2B sourcing advisory and cross-category trade."
+        >
+          翌豐（香港）國際有限公司。立足香港，以逾十年服裝供應鏈經驗為根基，結合私有化 AI 數碼營運能力，提供跨境零售、B2B 採購諮詢及跨品類進出口貿易服務。
         </p>
-        <a class="link-underline light" href="#editorial">Discover the Collection</a>
+        <div class="hero-actions">
+          <a class="link-underline light" href="#business" data-zh="探索核心業務" data-en="Explore Our Services">探索核心業務</a>
+          <a class="link-underline light subtle" href="#ai-studio" data-zh="了解 AI 跨境賦能" data-en="AI Commerce Studio">了解 AI 跨境賦能</a>
+        </div>
       </div>
       <div class="hero-scroll"><span>SCROLL</span></div>
     </section>
 
     <!-- ========== MANIFESTO ========== -->
     <section class="section manifesto" id="manifesto">
-      <p class="eyebrow">Maison Statement</p>
+      <p class="eyebrow" data-zh="Maison Statement · 品牌立場" data-en="Maison Statement">Maison Statement · 品牌立場</p>
       <h2 class="display center">
         <em>A House of</em><br />
         Chinese Craftsmanship,<br />
         Hong Kong Vision.
       </h2>
       <div class="manifesto-body">
-        <p>
-          我们相信，中国的服装产业已经具备世界级的工艺与柔性生产能力——
-          从一张皮革的鞣制，到一件大衣的针脚，从毛皮的拼接，到羽绒的填充。
+        <p
+          data-zh="我們深信，中國服裝與消費品製造業已具備世界級的工藝精度與柔性生產力——從一張皮革的鞣製與版型打樣，到跨品類商品的規格核驗與批次品控。"
+          data-en="We believe China’s apparel and consumer manufacturing base delivers world-class craftsmanship and agile production — from leather tanning and tailored pattern-making to disciplined cross-category quality control."
+        >
+          我們深信，中國服裝與消費品製造業已具備世界級的工藝精度與柔性生產力——從一張皮革的鞣製與版型打樣，到跨品類商品的規格核驗與批次品控。
         </p>
-        <p>
-          <strong>TomorrowSight</strong> 以香港为国际化窗口，
-          把这份来自中国工厂的匠心，用奢侈品行业熟悉的语言，
-          重新交付给欧美、中东与新兴市场的买家与品牌。
+        <p
+          data-zh="<strong>TomorrowSight</strong> 以香港作為國際商貿與結算樞紐，把供應鏈經驗、透明的進出口成本分析與 AI 輔助內容營運結合，協助海外買家與內地企業更穩健地連接全球市場。"
+          data-en="<strong>TomorrowSight</strong> operates from Hong Kong as an international trading and settlement hub — uniting supply-chain judgement, transparent landed-cost analysis and AI-assisted digital operations to connect mainland makers with global buyers."
+        >
+          <strong>TomorrowSight</strong> 以香港作為國際商貿與結算樞紐，把供應鏈經驗、透明的進出口成本分析與 AI 輔助內容營運結合，協助海外買家與內地企業更穩健地連接全球市場。
         </p>
       </div>
     </section>
@@ -75,8 +96,19 @@
     <!-- ========== EDITORIAL GRID ========== -->
     <section class="editorial" id="editorial">
       <div class="editorial-head">
-        <p class="eyebrow">Editorial · AW Collection</p>
-        <h2 class="display">Campaign.</h2>
+        <div>
+          <p class="eyebrow" data-zh="Signature Showcase · 核心服裝視覺" data-en="Signature Showcase · Apparel Heritage">
+            Signature Showcase · 核心服裝視覺
+          </p>
+          <h2 class="display">Campaign.</h2>
+        </div>
+        <p
+          class="editorial-note"
+          data-zh="以皮衣、皮草、羽絨大衣與工坊工藝作為網站核心展示，方便買家先確認產品方向，再按規格、起訂量與交付要求深入洽談。"
+          data-en="Leather, fur, outerwear and atelier craftsmanship anchor our showcase — giving buyers a clear starting point before discussing specifications, MOQs and delivery terms."
+        >
+          以皮衣、皮草、羽絨大衣與工坊工藝作為網站核心展示，方便買家先確認產品方向，再按規格、起訂量與交付要求深入洽談。
+        </p>
       </div>
       <div class="editorial-grid">
         <figure class="ed-item tall slot" data-fallback="02">
@@ -84,7 +116,7 @@
           <figcaption>
             <span class="num">01</span>
             <span class="cat">Leather</span>
-            <span class="cn">皮衣</span>
+            <span class="cn" data-zh="皮衣" data-en="Jackets &amp; Tailoring">皮衣</span>
           </figcaption>
         </figure>
         <figure class="ed-item slot" data-fallback="03">
@@ -92,7 +124,7 @@
           <figcaption>
             <span class="num">02</span>
             <span class="cat">Fur</span>
-            <span class="cn">皮草</span>
+            <span class="cn" data-zh="皮草" data-en="Shearling &amp; Fur">皮草</span>
           </figcaption>
         </figure>
         <figure class="ed-item slot" data-fallback="04">
@@ -100,7 +132,7 @@
           <figcaption>
             <span class="num">03</span>
             <span class="cat">Outerwear</span>
-            <span class="cn">外套</span>
+            <span class="cn" data-zh="羽絨・大衣" data-en="Down &amp; Overcoats">羽絨・大衣</span>
           </figcaption>
         </figure>
         <figure class="ed-item wide slot" data-fallback="05">
@@ -108,37 +140,102 @@
           <figcaption>
             <span class="num">04</span>
             <span class="cat">The Atelier</span>
-            <span class="cn">工坊</span>
+            <span class="cn" data-zh="打樣與品控工坊" data-en="Sampling &amp; QC">打樣與品控工坊</span>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- ========== CATEGORIES ========== -->
+    <!-- ========== COLLECTIONS & CROSS-CATEGORY SCOPE ========== -->
     <section class="section categories dark" id="categories">
-      <p class="eyebrow light">Collections</p>
+      <p class="eyebrow light" data-zh="Product Scope · 商品展示與跨品類延伸" data-en="Product Scope · Apparel Core &amp; Beyond">
+        Product Scope · 商品展示與跨品類延伸
+      </p>
       <h2 class="display light">Four Pillars.</h2>
       <div class="pillars">
         <article>
           <span class="pillar-num">I</span>
-          <h3>Leather Jackets<em>皮衣</em></h3>
-          <p>机车、复古、商务三条线。小牛皮、羊皮、植鞣皮多种工艺，男女款。</p>
+          <h3>Leather Jackets<em data-zh="皮衣" data-en="Apparel Core">皮衣</em></h3>
+          <p
+            data-zh="機車、復古、商務三條產品線；涵蓋小牛皮、羊皮、植鞣皮工藝，嚴格核對皮紋、光澤、車線、拉鏈及分色補單期。"
+            data-en="Moto, heritage and tailored lines in calfskin, lambskin and vegetable-tanned leather — verified across grain, finish, stitching, hardware and reorder lead times."
+          >
+            機車、復古、商務三條產品線；涵蓋小牛皮、羊皮、植鞣皮工藝，嚴格核對皮紋、光澤、車線、拉鏈及分色補單期。
+          </p>
         </article>
         <article>
           <span class="pillar-num">II</span>
-          <h3>Fur Coats<em>皮草</em></h3>
-          <p>狐狸毛、貂绒、羊羔毛大衣与拼接款。工厂级针工与配色体系。</p>
+          <h3>Fur Coats<em data-zh="皮草" data-en="Apparel Core">皮草</em></h3>
+          <p
+            data-zh="狐狸毛、貂絨、羊羔毛大衣與拼接款；從毛種規格、版型尺碼到樣辦與大貨一致性，提供完整工廠級品控支援。"
+            data-en="Fox, mink-blend, shearling coats and panelled silhouettes with rigorous spec checks from sample approval to bulk consistency."
+          >
+            狐狸毛、貂絨、羊羔毛大衣與拼接款；從毛種規格、版型尺碼到樣辦與大貨一致性，提供完整工廠級品控支援。
+          </p>
         </article>
         <article>
           <span class="pillar-num">III</span>
-          <h3>Down &amp; Overcoats<em>羽绒・大衣</em></h3>
-          <p>户外羽绒、长款大衣、风衣与季节性外套，覆盖轻奢至中高端价位带。</p>
+          <h3>Down &amp; Overcoats<em data-zh="羽絨・大衣" data-en="Apparel Core">羽絨・大衣</em></h3>
+          <p
+            data-zh="戶外羽絨、長款大衣、風衣及季節性外套，兼顧輕奢至中高端價位帶，支援跨市場尺碼表與單位成本估算。"
+            data-en="Performance down, long wool overcoats, trench coats and seasonal outerwear spanning contemporary to accessible-luxury tiers."
+          >
+            戶外羽絨、長款大衣、風衣及季節性外套，兼顧輕奢至中高端價位帶，支援跨市場尺碼表與單位成本估算。
+          </p>
         </article>
         <article>
           <span class="pillar-num">IV</span>
-          <h3>Ready-to-wear<em>男女装</em></h3>
-          <p>针织、西装、牛仔、T 恤等日常时装线，为品牌客户提供完整开发支持。</p>
+          <h3>Ready-to-Wear<em data-zh="男女成衣" data-en="Apparel Core">男女成衣</em></h3>
+          <p
+            data-zh="針織、西裝、牛仔及日常時裝線，配合買家目標價與交期，提供選款比價、打樣跟進及多語言上架支援。"
+            data-en="Knitwear, tailoring, denim and everyday collections supported with supplier benchmarking, sampling follow-up and multilingual launch assets."
+          >
+            針織、西裝、牛仔及日常時裝線，配合買家目標價與交期，提供選款比價、打樣跟進及多語言上架支援。
+          </p>
         </article>
+      </div>
+
+      <div class="scope-extension">
+        <div class="scope-head">
+          <span class="scope-kicker" data-zh="CROSS-CATEGORY EXTENSION · 跨品類採購與諮詢延伸" data-en="CROSS-CATEGORY EXTENSION">
+            CROSS-CATEGORY EXTENSION · 跨品類採購與諮詢延伸
+          </span>
+          <p
+            data-zh="以上服裝品類為本網站展示重點；本公司的貿易、尋源及諮詢服務不限於服裝，可按客戶規格與目的地合規要求，審慎延伸至以下品類："
+            data-en="While apparel is our signature showcase, our sourcing, trade and advisory services extend beyond garments on a mandate basis across selected consumer categories:"
+          >
+            以上服裝品類為本網站展示重點；本公司的貿易、尋源及諮詢服務不限於服裝，可按客戶規格與目的地合規要求，審慎延伸至以下品類：
+          </p>
+        </div>
+        <div class="scope-grid">
+          <div class="scope-item">
+            <strong data-zh="鞋履、箱包及配飾" data-en="Footwear, Bags &amp; Accessories">鞋履、箱包及配飾</strong>
+            <span
+              data-zh="核對用料、尺寸、外箱體積與破損風險，比較包裝對運費、倉儲及退換貨之影響。"
+              data-en="Material, sizing, carton-volume and transit-risk benchmarking to optimise freight and return costs."
+            >
+              核對用料、尺寸、外箱體積與破損風險，比較包裝對運費、倉儲及退換貨之影響。
+            </span>
+          </div>
+          <div class="scope-item">
+            <strong data-zh="家居用品、包裝及輔料" data-en="Homeware, Packaging &amp; Trims">家居用品、包裝及輔料</strong>
+            <span
+              data-zh="梳理規格公差、批次一致性、包裝防護、測試要求及交貨周期，整理驗收清單。"
+              data-en="Tolerance checks, batch consistency, protective packaging evaluation and pre-shipment inspection checklists."
+            >
+              梳理規格公差、批次一致性、包裝防護、測試要求及交貨周期，整理驗收清單。
+            </span>
+          </div>
+          <div class="scope-item">
+            <strong data-zh="其他合規進出口商品" data-en="Bespoke Import / Export Goods">其他合規進出口商品</strong>
+            <span
+              data-zh="依用途、來源地、目的地法規及專業檢測要求逐項評估，清晰劃分諮詢、跟單與自營邊界。"
+              data-en="Case-by-case feasibility assessment by origin, destination compliance and required testing prior to engagement."
+            >
+              依用途、來源地、目的地法規及專業檢測要求逐項評估，清晰劃分諮詢、跟單與自營邊界。
+            </span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -149,107 +246,301 @@
           <img src="images/06-house.jpg" alt="The House" onerror="this.style.display='none'" />
         </figure>
         <div class="house-text">
-          <p class="eyebrow">The House · 公司介绍</p>
+          <p class="eyebrow" data-zh="The House · 公司介紹" data-en="The House · About Us">The House · 公司介紹</p>
           <h2 class="display">A Hong Kong<br /><em>Trading House.</em></h2>
-          <p>
-            TomorrowSight (HK) International Limited，
-            中文名<strong>翌豐（香港）國際有限公司</strong>，
-            2025 年于香港注册成立。
+          <p
+            data-zh="<strong>TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED</strong>（中文名稱：<strong>翌豐（香港）國際有限公司</strong>）於 2025 年 3 月在香港特別行政區註冊成立。"
+            data-en="<strong>TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED</strong> (翌豐（香港）國際有限公司) was incorporated in Hong Kong SAR in March 2025."
+          >
+            <strong>TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED</strong>（中文名稱：<strong>翌豐（香港）國際有限公司</strong>）於 2025 年 3 月在香港特別行政區註冊成立。
           </p>
-          <p>
-            核心团队深耕中国男女装行业十余年，
-            在皮革、毛皮、羽绒与外套品类拥有完整的工厂资源、
-            品控体系与款式开发能力。
-            公司以香港为国际化窗口，整合内地成熟供应链，
-            面向跨境电商平台与海外买家、品牌与经销商提供一站式服务。
+          <p
+            data-zh="創辦人深耕中國內地服裝電商及供應鏈逾十年，曾深度參與天貓、京東、拼多多及得物等主流平台營運，熟悉皮衣、皮草及外套的選款、打樣、品控與售後管理，並累積了逾 400 家工廠的行業聯繫資源。"
+            data-en="Backed by over a decade of mainland apparel e-commerce and supply-chain operations across major platforms — alongside a founder-built network of 400+ industry factory contacts — we specialise in product selection, sampling, quality control and after-sales management."
+          >
+            創辦人深耕中國內地服裝電商及供應鏈逾十年，曾深度參與天貓、京東、拼多多及得物等主流平台營運，熟悉皮衣、皮草及外套的選款、打樣、品控與售後管理，並累積了逾 400 家工廠的行業聯繫資源。
+          </p>
+          <p
+            data-zh="<strong>兩地清晰分工：</strong>香港公司負責國際合約簽訂、項目報價、成果交付、跨幣種結算、賬務合規以及海外網店與買家對接；內地供應鏈端則專注產品尋源、樣辦核對、工廠比價與品質檢查。"
+            data-en="<strong>Clear Hong Kong–Mainland Division:</strong> Our Hong Kong entity oversees international contracting, quoting, deliverable sign-off, settlement, accounting compliance and overseas storefront management, while mainland operations focus on sourcing, sampling, factory benchmarking and quality inspection."
+          >
+            <strong>兩地清晰分工：</strong>香港公司負責國際合約簽訂、項目報價、成果交付、跨幣種結算、賬務合規以及海外網店與買家對接；內地供應鏈端則專注產品尋源、樣辦核對、工廠比價與品質檢查。
           </p>
           <ul class="house-stats">
-            <li><strong>10<span>+</span></strong><em>Years of expertise<br />行业经验</em></li>
-            <li><strong>400<span>+</span></strong><em>Partner factories<br />合作工厂</em></li>
-            <li><strong>2025</strong><em>Founded in Hong Kong<br />香港成立</em></li>
+            <li>
+              <strong>10<span>+</span></strong>
+              <em data-zh="Years of expertise<br />逾十年服裝供應鏈經驗" data-en="Years of expertise<br />Apparel &amp; E-commerce">
+                Years of expertise<br />逾十年服裝供應鏈經驗
+              </em>
+            </li>
+            <li>
+              <strong>400<span>+</span></strong>
+              <em data-zh="Industry contacts<br />累積逾 400 家工廠聯繫" data-en="Industry contacts<br />Founder Factory Network">
+                Industry contacts<br />累積逾 400 家工廠聯繫
+              </em>
+            </li>
+            <li>
+              <strong>2025</strong>
+              <em data-zh="Incorporated in HK<br />香港特別行政區成立" data-en="Incorporated in HK<br />Hong Kong SAR">
+                Incorporated in HK<br />香港特別行政區成立
+              </em>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ========== BUSINESS ========== -->
+    <!-- ========== CORE SERVICES & ENGAGEMENT ========== -->
     <section class="section business dark" id="business">
-      <p class="eyebrow light">Trade · 核心业务</p>
-      <h2 class="display light">Three Lines of Trade.</h2>
-      <div class="trade-cards">
+      <p class="eyebrow light" data-zh="Services · 核心業務與貿易架構" data-en="Services · Trade &amp; Advisory">
+        Services · 核心業務與貿易架構
+      </p>
+      <h2 class="display light">Four Lines of Business.</h2>
+      <div class="trade-cards four-col">
         <article>
           <span class="roman">I</span>
-          <h3>Cross-border Retail<em>跨境电商零售</em></h3>
-          <p>运营 Shopify 独立站与 Amazon 店铺，面向欧美市场销售中高端皮衣与外套。</p>
+          <h3>Cross-Border Retail<em data-zh="跨境電商零售" data-en="Shopify &amp; Amazon">跨境電商零售</em></h3>
+          <p
+            data-zh="已開設自營 Shopify 獨立站及 Amazon 店舖，面向海外市場開展皮衣與外套零售營運，以真實訂單、退貨與結算數據持續優化商品頁、尺碼指引與毛利結構。"
+            data-en="Self-operated Shopify and Amazon storefronts serving overseas markets — optimising listings, sizing guides, fulfilment and net unit economics from live order and return data."
+          >
+            已開設自營 Shopify 獨立站及 Amazon 店舖，面向海外市場開展皮衣與外套零售營運，以真實訂單、退貨與結算數據持續優化商品頁、尺碼指引與毛利結構。
+          </p>
         </article>
         <article>
           <span class="roman">II</span>
-          <h3>B2B Export<em>出口贸易</em></h3>
-          <p>为海外品牌与买手提供 OEM / ODM 代工、大货批发与小单快反服务。</p>
+          <h3>B2B Trade Advisory<em data-zh="B2B 採購與貿易諮詢" data-en="Sourcing &amp; Costing">B2B 採購與貿易諮詢</em></h3>
+          <p
+            data-zh="面向進出口企業與買家提供選品尋源、多供應商報價比較、目的地落地成本測算、批發與零售渠道對比及退貨原因診斷，交付結構化規格表與決策報告。"
+            data-en="Supplier benchmarking, landed-cost comparisons across currencies and incoterms, wholesale-vs-retail channel evaluations and return diagnostics delivered as actionable reports."
+          >
+            面向進出口企業與買家提供選品尋源、多供應商報價比較、目的地落地成本測算、批發與零售渠道對比及退貨原因診斷，交付結構化規格表與決策報告。
+          </p>
         </article>
         <article>
           <span class="roman">III</span>
-          <h3>Supply-chain Services<em>供应链整合</em></h3>
-          <p>依托 400+ 工厂网络，提供找厂、验厂、开发打样、品控与物流报关的一站式方案。</p>
+          <h3>Import, Export &amp; Re-export<em data-zh="進出口及轉口支援" data-en="Clear Mandate Boundaries">進出口及轉口支援</em></h3>
+          <p
+            data-zh="接洽前即釐清貨物、資金與單據權責，清晰區分「受託諮詢」「採購跟單支援」與「自營小批量試單買賣」三種參與方式；跨境直運與香港轉運均據實列明文件。"
+            data-en="Every mandate defines cargo, payment and documentation roles upfront — separating Advisory Mandates, Sourcing &amp; Merchandising Support and Selective Principal Trial Orders."
+          >
+            接洽前即釐清貨物、資金與單據權責，清晰區分「受託諮詢」「採購跟單支援」與「自營小批量試單買賣」三種參與方式；跨境直運與香港轉運均據實列明文件。
+          </p>
+        </article>
+        <article>
+          <span class="roman">IV</span>
+          <h3>AI Content &amp; Ops<em data-zh="AI 視覺與營運賦能" data-en="Digital Commerce Studio">AI 視覺與營運賦能</em></h3>
+          <p
+            data-zh="依獲授權商品實拍圖，為跨境賣家與出口商提供多場景商品圖、直式短片樣稿、多語言上架文稿及營運範本設計，配合工時與單件合格成本評估。"
+            data-en="Turning authorised product photography into multi-scene visuals, vertical short-video pilots, multilingual listings and repeatable workflow templates with tracked unit costs."
+          >
+            依獲授權商品實拍圖，為跨境賣家與出口商提供多場景商品圖、直式短片樣稿、多語言上架文稿及營運範本設計，配合工時與單件合格成本評估。
+          </p>
+        </article>
+      </div>
+
+      <div class="engagement-bar">
+        <div class="engagement-label" data-zh="COMMERCIAL ENGAGEMENT MODELS · 清晰合作與收費模式" data-en="COMMERCIAL ENGAGEMENT MODELS">
+          COMMERCIAL ENGAGEMENT MODELS · 清晰合作與收費模式
+        </div>
+        <div class="engagement-grid">
+          <div class="eng-card">
+            <span class="eng-tag">01</span>
+            <h4 data-zh="單項定額費 · Project-Based" data-en="Project-Based Fixed Fee">單項定額費 · Project-Based</h4>
+            <p
+              data-zh="適用於單次詢價比價、選品評估或按款/按條計費之商品圖片與短片製作，確認清單與總額後按約交付請款。"
+              data-en="Ideal for single sourcing comparisons, landed-cost studies or per-SKU visual assets with pre-agreed scope and deliverables."
+            >
+              適用於單次詢價比價、選品評估或按款/按條計費之商品圖片與短片製作，確認清單與總額後按約交付請款。
+            </p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-tag">02</span>
+            <h4 data-zh="分階段服務費 · Milestone-Based" data-en="Milestone-Based Fee">分階段服務費 · Milestone-Based</h4>
+            <p
+              data-zh="適用於涵蓋尋源、打樣、試單、交期跟進或資料庫建置之項目，按已驗收階段分期結算，權責清晰。"
+              data-en="Structured across sourcing, sampling, trial order and delivery follow-up milestones — billed upon verified stage completion."
+            >
+              適用於涵蓋尋源、打樣、試單、交期跟進或資料庫建置之項目，按已驗收階段分期結算，權責清晰。
+            </p>
+          </div>
+          <div class="eng-card">
+            <span class="eng-tag">03</span>
+            <h4 data-zh="定期顧問費 · Retainer" data-en="Periodic Advisory Retainer">定期顧問費 · Retainer</h4>
+            <p
+              data-zh="適用於需按月或按季持續更新多語言商品頁、雙語客服知識庫及銷售退貨覆盤之長期合作企業。"
+              data-en="Monthly or quarterly mandates for ongoing catalogue updates, bilingual customer-care playbooks and SKU margin reviews."
+            >
+              適用於需按月或按季持續更新多語言商品頁、雙語客服知識庫及銷售退貨覆盤之長期合作企業。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== AI COMMERCE STUDIO ========== -->
+    <section class="section ai-studio" id="ai-studio">
+      <div class="ai-head">
+        <div>
+          <p class="eyebrow" data-zh="AI Commerce Studio · 人工智能跨境賦能" data-en="AI Commerce Studio">
+            AI Commerce Studio · 人工智能跨境賦能
+          </p>
+          <h2 class="display">
+            <em>Private AI,</em><br />
+            Human-Verified Craft.
+          </h2>
+        </div>
+        <p
+          class="ai-intro"
+          data-zh="我們將 AI 作為提升跨境貿易與電商營運效率的實用工具，而非脫離實物的概念包裝。所有 AI 輔助流程均建立在私有算力保密、實物逐項核對與獲授權人員終審三項紀律之上。"
+          data-en="We deploy AI as a practical operational multiplier — grounded in private local computing, strict physical-sample verification and human sign-off on every commercial decision."
+        >
+          我們將 AI 作為提升跨境貿易與電商營運效率的實用工具，而非脫離實物的概念包裝。所有 AI 輔助流程均建立在私有算力保密、實物逐項核對與獲授權人員終審三項紀律之上。
+        </p>
+      </div>
+
+      <div class="ai-grid">
+        <article class="ai-card">
+          <span class="ai-index">01 · PRIVACY</span>
+          <h3 data-zh="本地私有算力與資料保密" data-en="Private Local Infrastructure">本地私有算力與資料保密</h3>
+          <p
+            data-zh="於本地私有環境處理商品原圖、供應商報價及交付檔案，減少向外傳送敏感商業資料；未經客戶書面同意，絕不將非公開資料提供予外部 AI 服務。"
+            data-en="Original product photography, supplier quotes and client files are processed in a private local computing environment. Confidential materials are never sent to external AI services without explicit client consent."
+          >
+            於本地私有環境處理商品原圖、供應商報價及交付檔案，減少向外傳送敏感商業資料；未經客戶書面同意，絕不將非公開資料提供予外部 AI 服務。
+          </p>
+        </article>
+        <article class="ai-card">
+          <span class="ai-index">02 · ACCURACY</span>
+          <h3 data-zh="實物逐項核對，拒絕失真" data-en="Physical Verification Discipline">實物逐項核對，拒絕失真</h3>
+          <p
+            data-zh="以實拍素材為基準製作白底圖、多場景圖及直式短片；所有對外畫面均須逐項比對顏色、皮紋、光澤、車線、拉鏈及尺寸規格，如出現偏差一律重製或採用實拍圖。"
+            data-en="Every visual asset starts from real photography and is checked line-by-line against physical samples — colour, leather grain, sheen, stitching, hardware and dimensions. Any distortion is rejected in favour of real footage."
+          >
+            以實拍素材為基準製作白底圖、多場景圖及直式短片；所有對外畫面均須逐項比對顏色、皮紋、光澤、車線、拉鏈及尺寸規格，如出現偏差一律重製或採用實拍圖。
+          </p>
+        </article>
+        <article class="ai-card">
+          <span class="ai-index">03 · OPERATIONS</span>
+          <h3 data-zh="覆蓋電商全鏈路之精細營運" data-en="End-to-End Commerce Workflow">覆蓋電商全鏈路之精細營運</h3>
+          <p
+            data-zh="將 AI 輔助延伸至市場選款、雙語詢價整理、供應商報價對照、多語言商品上架、跨店缺貨預警、雙語尺碼與護理問答、退貨歸因分析及週度盈利對賬。"
+            data-en="Supporting market selection, bilingual RFQ structuring, supplier quote comparison, multilingual catalogue launches, stock-out alerts, bilingual sizing &amp; care Q&amp;A, return-cause analysis and weekly margin reconciliation."
+          >
+            將 AI 輔助延伸至市場選款、雙語詢價整理、供應商報價對照、多語言商品上架、跨店缺貨預警、雙語尺碼與護理問答、退貨歸因分析及週度盈利對賬。
+          </p>
+        </article>
+        <article class="ai-card">
+          <span class="ai-index">04 · GOVERNANCE</span>
+          <h3 data-zh="人工覆核與可量化成本交付" data-en="Human Sign-Off &amp; Cost Discipline">人工覆核與可量化成本交付</h3>
+          <p
+            data-zh="AI 負責整理數據與標示異常，所有正式報價、上架調價、退款、合約與發貨決策均由專人覆核確認；按樣稿先行、分批交付並追蹤單件工時與合格率。"
+            data-en="AI structures data and flags anomalies while authorised personnel approve every quote, listing, refund and shipment. Client work begins with an approved sample set, followed by batch delivery with tracked turnaround and pass rates."
+          >
+            AI 負責整理數據與標示異常，所有正式報價、上架調價、退款、合約與發貨決策均由專人覆核確認；按樣稿先行、分批交付並追蹤單件工時與合格率。
+          </p>
         </article>
       </div>
     </section>
 
-    <!-- ========== JOURNAL / TIMELINE ========== -->
+    <!-- ========== ROADMAP / TIMELINE ========== -->
     <section class="section journal" id="journal">
-      <p class="eyebrow">Journal · The Chapters</p>
+      <p class="eyebrow" data-zh="Roadmap · 2025–2029 穩健發展路徑" data-en="Roadmap · 2025–2029">
+        Roadmap · 2025–2029 穩健發展路徑
+      </p>
       <h2 class="display">A House in Motion.</h2>
       <ol class="chapters">
         <li>
           <span class="chapter-year">MMXXV<em>2025</em></span>
-          <h3>The House is Founded</h3>
-          <p>翌豐（香港）國際有限公司于香港注册成立，整合十余年中国服装供应链资源，确立皮革、毛皮、羽绒与外套四大品类主线。</p>
+          <div>
+            <h3 data-zh="香港創立奠基 · Foundation in Hong Kong" data-en="Foundation in Hong Kong">
+              香港創立奠基 · Foundation in Hong Kong
+            </h3>
+            <p
+              data-zh="2025 年 3 月於香港註冊成立翌豐（香港）國際有限公司，建立香港銀行戶口、公司秘書、會計及核數合規體系，整合逾十年服裝供應鏈經驗與行業工廠聯繫。"
+              data-en="Incorporated in Hong Kong SAR in March 2025; established corporate banking, company secretarial, accounting and audit foundations while consolidating 10+ years of China apparel supply-chain contacts."
+            >
+              2025 年 3 月於香港註冊成立翌豐（香港）國際有限公司，建立香港銀行戶口、公司秘書、會計及核數合規體系，整合逾十年服裝供應鏈經驗與行業工廠聯繫。
+            </p>
+          </div>
         </li>
         <li>
           <span class="chapter-year">MMXXVI<em>2026</em></span>
-          <h3>Global Trade Network, Activated</h3>
-          <p>与多家内地出口贸易商及服装工厂达成战略合作，跨境贸易通路搭建完成；Shopify、Amazon 与 B2B 三条出海通路同步启用，首批样品进入全球市场。</p>
+          <div>
+            <h3 data-zh="通路與 AI 能力落地 · Channels &amp; AI Live" data-en="Channels &amp; AI Capabilities Live">
+              通路與 AI 能力落地 · Channels &amp; AI Live
+            </h3>
+            <p
+              data-zh="完成 Shopify 獨立站與 Amazon 店舖開設；與內地企業簽署首批 B2B 業務諮詢合約；建成私有本地 AI 運算環境，啟動商品圖片小批量製作與直式短片試製。"
+              data-en="Launched Shopify and Amazon storefronts; signed initial B2B trade advisory engagements with mainland enterprises; deployed private local AI infrastructure for product imagery and short-video pilots."
+            >
+              完成 Shopify 獨立站與 Amazon 店舖開設；與內地企業簽署首批 B2B 業務諮詢合約；建成私有本地 AI 運算環境，啟動商品圖片小批量製作與直式短片試製。
+            </p>
+          </div>
         </li>
         <li>
-          <span class="chapter-year">MMXXVII<em>2027 →</em></span>
-          <h3>Scale, Elevation, Beyond</h3>
-          <p>全球店铺规模化运营，B2B 大货订单常态化交付；同步推进自有品牌线与中东、东南亚、拉美新兴市场渠道布局。</p>
+          <span class="chapter-year">MMXXVII–XXIX<em>2027–2029</em></span>
+          <div>
+            <h3 data-zh="三年穩健深耕與拓展 · Disciplined Expansion" data-en="Three-Year Disciplined Expansion">
+              三年穩健深耕與拓展 · Disciplined Expansion
+            </h3>
+            <p
+              data-zh="2027 年推進現有 B2B 諮詢合約交付、雙店精細營運與 AI 樣稿實測；2028 年發展重複採購支援、多語言零售服務及標準化內容範本；2029 年按實際毛利、回款周期與售後數據，審慎擴大小批量自營分銷與多市場佈局。"
+              data-en="Executing active B2B advisory mandates and bilingual storefront operations (2027), building repeat sourcing and standardised multilingual content workflows (2028), and expanding selective principal distribution prudently based on verified margins and cash collection (2029)."
+            >
+              2027 年推進現有 B2B 諮詢合約交付、雙店精細營運與 AI 樣稿實測；2028 年發展重複採購支援、多語言零售服務及標準化內容範本；2029 年按實際毛利、回款周期與售後數據，審慎擴大小批量自營分銷與多市場佈局。
+            </p>
+          </div>
         </li>
       </ol>
     </section>
 
     <!-- ========== CONTACT ========== -->
     <section class="section contact" id="contact">
-      <p class="eyebrow">Contact · 合作洽谈</p>
+      <p class="eyebrow" data-zh="Contact · 合作洽談" data-en="Contact · Business Enquiries">Contact · 合作洽談</p>
       <h2 class="display center">
         <em>Enquiries</em><br />are welcomed.
       </h2>
-      <p class="contact-lede center">
-        无论你是寻求稳定中国供应链的海外买手，<br />
-        还是希望共同开拓海外渠道的品牌与合作方，<br />
-        欢迎通过以下方式与我们取得联系。
+      <p
+        class="contact-lede center"
+        data-zh="無論您是尋求可靠中國供應鏈的海外買家、計劃評估進出口成本與海外渠道的企業，還是需要合規高效的跨境商品內容支援，歡迎與我們聯絡。"
+        data-en="Whether you are an overseas buyer sourcing from China, a business benchmarking export costs and retail channels, or a brand seeking disciplined multilingual product content, we welcome your enquiry."
+      >
+        無論您是尋求可靠中國供應鏈的海外買家、計劃評估進出口成本與海外渠道的企業，還是需要合規高效的跨境商品內容支援，歡迎與我們聯絡。
       </p>
       <div class="contact-grid">
         <div class="contact-box">
-          <span>Company</span>
+          <span data-zh="公司全稱 · Company" data-en="Company">公司全稱 · Company</span>
           <strong>TOMORROW SIGHT (HONGKONG)<br />INTERNATIONAL LIMITED</strong>
           <em>翌豐（香港）國際有限公司</em>
         </div>
         <div class="contact-box">
-          <span>Headquarters</span>
-          <strong>Hong Kong SAR</strong>
-          <em>Incorporated 2025</em>
+          <span data-zh="註冊地 · Headquarters" data-en="Headquarters">註冊地 · Headquarters</span>
+          <strong data-zh="香港特別行政區" data-en="Hong Kong SAR">香港特別行政區</strong>
+          <em data-zh="2025 年 3 月成立" data-en="Incorporated March 2025">2025 年 3 月成立</em>
         </div>
         <div class="contact-box">
-          <span>Domain</span>
+          <span data-zh="官方網站 · Websites" data-en="Official Websites">官方網站 · Websites</span>
           <strong>tomorrowsight.cn<br />tmrsight.com</strong>
-          <em>Official websites</em>
+          <em data-zh="雙域名同步官網" data-en="Global &amp; Asia Access">雙域名同步官網</em>
         </div>
         <div class="contact-box">
-          <span>Business</span>
+          <span data-zh="商務郵箱 · Email" data-en="Business Email">商務郵箱 · Email</span>
           <strong><a href="mailto:info@tomorrowsight.cn">info@tomorrowsight.cn</a></strong>
-          <em>General &amp; B2B enquiries · 商务合作</em>
+          <em data-zh="B2B 諮詢 · 採購 · 內容合作" data-en="General, B2B &amp; Sourcing Enquiries">B2B 諮詢 · 採購 · 內容合作</em>
         </div>
+      </div>
+
+      <div class="enquiry-guide">
+        <span class="guide-title" data-zh="詢盤建議附帶資料" data-en="To help us respond efficiently, please include:">
+          詢盤建議附帶資料
+        </span>
+        <p
+          data-zh="來信至 info@tomorrowsight.cn 時，可簡要註明：① 商品品類與主要規格　② 目標銷售市場　③ 預計數量及期望交期　④ 合作意向（採購諮詢 / 跟單支援 / 跨境內容製作）。"
+          data-en="When emailing info@tomorrowsight.cn, feel free to share: (1) Product category &amp; core specifications, (2) Target market, (3) Indicative volume &amp; delivery window, and (4) Engagement type (Trade Advisory / Sourcing Support / Commerce Content)."
+        >
+          來信至 info@tomorrowsight.cn 時，可簡要註明：① 商品品類與主要規格　② 目標銷售市場　③ 預計數量及期望交期　④ 合作意向（採購諮詢 / 跟單支援 / 跨境內容製作）。
+        </p>
       </div>
     </section>
 
@@ -259,14 +550,66 @@
       </div>
       <div class="footer-inner">
         <div>
-          <strong>TomorrowSight (HK) International Limited</strong>
-          <span>翌豐（香港）國際有限公司 · Incorporated in Hong Kong SAR</span>
+          <strong>TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED</strong>
+          <span
+            data-zh="翌豐（香港）國際有限公司 · 於香港特別行政區註冊成立"
+            data-en="翌豐（香港）國際有限公司 · Incorporated in Hong Kong SAR"
+          >
+            翌豐（香港）國際有限公司 · 於香港特別行政區註冊成立
+          </span>
         </div>
         <div class="footer-meta">
-          <span>Leather · Fur · Outerwear</span>
-          <span>© 2025–2026 TomorrowSight. All rights reserved.</span>
+          <span data-zh="Cross-Border Retail · B2B Sourcing Advisory · AI Commerce" data-en="Cross-Border Retail · B2B Sourcing Advisory · AI Commerce">
+            Cross-Border Retail · B2B Sourcing Advisory · AI Commerce
+          </span>
+          <span>© 2025–2026 TOMORROW SIGHT (HONGKONG) INTERNATIONAL LIMITED. All rights reserved.</span>
         </div>
       </div>
     </footer>
+
+    <script>
+      (function () {
+        var buttons = document.querySelectorAll("[data-set-lang]");
+        var nodes = document.querySelectorAll("[data-zh][data-en]");
+        var titles = {
+          zh: "翌豐（香港）國際有限公司 | TomorrowSight — 香港跨境商貿與 AI 電商賦能",
+          en: "TomorrowSight — Hong Kong International Trading & AI Commerce"
+        };
+
+        function applyLang(lang) {
+          var target = lang === "en" ? "en" : "zh";
+          document.documentElement.lang = target === "en" ? "en" : "zh-Hant";
+          document.title = titles[target];
+          nodes.forEach(function (el) {
+            var val = el.getAttribute("data-" + target);
+            if (val !== null) {
+              el.innerHTML = val;
+            }
+          });
+          buttons.forEach(function (btn) {
+            var isActive = btn.getAttribute("data-set-lang") === target;
+            btn.classList.toggle("active", isActive);
+            btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+          });
+          try {
+            localStorage.setItem("ts_lang", target);
+          } catch (e) {}
+        }
+
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            applyLang(btn.getAttribute("data-set-lang"));
+          });
+        });
+
+        var params = new URLSearchParams(window.location.search);
+        var urlLang = params.get("lang");
+        var saved = null;
+        try {
+          saved = localStorage.getItem("ts_lang");
+        } catch (e) {}
+        applyLang(urlLang || saved || "zh");
+      })();
+    </script>
   </body>
 </html>
